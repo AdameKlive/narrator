@@ -1,0 +1,61 @@
+FILE: Master.strings.bank
+SIZE: 27832
+TYPE: b'FEV '
+
+CHUNK COUNTS:
+LIST: 31
+FMT : 1
+BNKI: 1
+SNDH: 1
+STDT: 1
+STBL: 1
+HASH: 1
+DEL : 1
+MUTE: 1
+REFI: 1
+PLAT: 1
+
+EXAMPLES:
+
+[FMT ]
+offset=12 size=8
+
+[LIST]
+offset=28 size=27796
+offset=80 size=4
+offset=92 size=4
+offset=104 size=4
+offset=116 size=4
+offset=128 size=4
+offset=140 size=4
+offset=152 size=4
+
+[BNKI]
+offset=40 size=32
+
+[SNDH]
+offset=440 size=0
+
+[STDT]
+offset=448 size=27325
+
+[STBL]
+offset=27782 size=0
+
+[HASH]
+offset=27790 size=2
+
+[DEL ]
+offset=27800 size=0
+
+[MUTE]
+offset=27808 size=0
+
+[REFI]
+offset=27816 size=0
+
+[PLAT]
+offset=27824 size=0
+
+ERRORS:
+None

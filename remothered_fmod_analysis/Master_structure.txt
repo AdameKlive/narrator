@@ -1,0 +1,434 @@
+FILE: Master.bank
+SIZE: 242563296
+TYPE: b'FEV '
+
+CHUNK COUNTS:
+LIST: 12230
+INST: 2839
+WAIB: 2214
+WAV : 1700
+BUS : 1486
+CTRO: 875
+GBSB: 572
+LCNT: 493
+MBSB: 463
+EVTB: 462
+TLNB: 462
+PROP: 448
+IBSB: 446
+PMLB: 413
+PLST: 403
+MUIB: 362
+EFFB: 272
+MODB: 264
+BEFB: 258
+PMEF: 258
+CURV: 220
+CTRL: 176
+TRNB: 118
+TRTL: 118
+CMDB: 94
+EVIB: 90
+SPIB: 41
+MAP : 39
+PRIB: 37
+PRMB: 24
+SNAB: 16
+SEFB: 12
+VCAB: 9
+RBSB: 5
+SCEF: 2
+FMT : 1
+BNKI: 1
+SLNB: 1
+SNDH: 1
+STDT: 1
+STBL: 1
+HASH: 1
+DEL : 1
+MUTE: 1
+REFI: 1
+PLAT: 1
+SND : 1
+
+EXAMPLES:
+
+[FMT ]
+offset=12 size=8
+
+[LIST]
+offset=28 size=1278078
+offset=80 size=56248
+offset=104 size=118
+offset=218 size=4
+offset=230 size=118
+offset=344 size=4
+offset=356 size=118
+offset=470 size=4
+
+[BNKI]
+offset=40 size=32
+
+[LCNT]
+offset=92 size=4
+offset=56348 size=4
+offset=59972 size=4
+offset=70190 size=4
+offset=70540 size=4
+offset=77544 size=4
+offset=81656 size=4
+offset=82528 size=4
+
+[IBSB]
+offset=116 size=42
+offset=242 size=42
+offset=368 size=42
+offset=494 size=42
+offset=620 size=42
+offset=746 size=42
+offset=872 size=42
+offset=998 size=42
+
+[BUS ]
+offset=166 size=44
+offset=292 size=44
+offset=418 size=44
+offset=544 size=44
+offset=670 size=44
+offset=796 size=44
+offset=922 size=44
+offset=1048 size=44
+
+[GBSB]
+offset=56372 size=42
+offset=56498 size=42
+offset=56624 size=42
+offset=56750 size=42
+offset=56876 size=42
+offset=57002 size=42
+offset=57128 size=42
+offset=57254 size=42
+
+[PROP]
+offset=59984 size=28
+offset=70202 size=28
+offset=70552 size=28
+offset=77556 size=46
+offset=81668 size=28
+offset=82540 size=46
+offset=98590 size=28
+offset=100450 size=46
+
+[RBSB]
+offset=132492 size=42
+offset=132642 size=42
+offset=132830 size=42
+offset=132980 size=42
+offset=133168 size=42
+
+[MBSB]
+offset=133354 size=42
+offset=133480 size=42
+offset=133650 size=42
+offset=133776 size=42
+offset=133968 size=42
+offset=134094 size=42
+offset=134220 size=42
+offset=134346 size=42
+
+[BEFB]
+offset=207654 size=20
+offset=207828 size=20
+offset=208082 size=20
+offset=208336 size=20
+offset=208612 size=20
+offset=208866 size=20
+offset=209074 size=20
+offset=209416 size=20
+
+[PMEF]
+offset=207682 size=19
+offset=207856 size=165
+offset=208110 size=165
+offset=208364 size=188
+offset=208640 size=165
+offset=208894 size=53
+offset=209102 size=188
+offset=209444 size=60
+
+[EFFB]
+offset=207710 size=20
+offset=208030 size=20
+offset=208284 size=20
+offset=208560 size=20
+offset=208814 size=20
+offset=208956 size=20
+offset=209298 size=20
+offset=209512 size=20
+
+[SEFB]
+offset=262786 size=36
+offset=262930 size=36
+offset=263026 size=36
+offset=263122 size=36
+offset=263266 size=36
+offset=263410 size=36
+offset=263554 size=36
+offset=263698 size=36
+
+[SCEF]
+offset=264394 size=25
+offset=264480 size=25
+
+[VCAB]
+offset=264602 size=48
+offset=264682 size=48
+offset=264810 size=64
+offset=264954 size=64
+offset=265050 size=48
+offset=265130 size=176
+offset=265338 size=128
+offset=265546 size=80
+
+[EVTB]
+offset=265858 size=175
+offset=266066 size=147
+offset=266246 size=147
+offset=266426 size=147
+offset=266606 size=147
+offset=266786 size=223
+offset=267042 size=147
+offset=267222 size=181
+
+[TLNB]
+offset=363276 size=52
+offset=363370 size=52
+offset=363464 size=52
+offset=363558 size=52
+offset=363652 size=52
+offset=363746 size=78
+offset=363866 size=52
+offset=363960 size=62
+
+[CTRO]
+offset=363348 size=2
+offset=363442 size=2
+offset=363536 size=2
+offset=363630 size=2
+offset=363724 size=2
+offset=363844 size=2
+offset=363938 size=2
+offset=364042 size=2
+
+[TRNB]
+offset=364306 size=60
+offset=364964 size=60
+offset=365394 size=60
+offset=365482 size=92
+offset=365774 size=92
+offset=366066 size=60
+offset=366154 size=60
+offset=366776 size=60
+
+[TRTL]
+offset=364374 size=0
+offset=365032 size=0
+offset=365462 size=0
+offset=365582 size=172
+offset=365874 size=172
+offset=366134 size=0
+offset=366222 size=172
+offset=366844 size=0
+
+[PMLB]
+offset=423024 size=38
+offset=423110 size=38
+offset=423260 size=38
+offset=423346 size=38
+offset=423448 size=38
+offset=423534 size=38
+offset=423620 size=38
+offset=423706 size=38
+
+[PRMB]
+offset=465004 size=62
+offset=465164 size=76
+offset=465272 size=84
+offset=465388 size=164
+offset=465584 size=62
+offset=465678 size=59
+offset=465836 size=96
+offset=465964 size=59
+
+[CTRL]
+offset=468066 size=52
+offset=468126 size=52
+offset=468186 size=52
+offset=468246 size=52
+offset=468306 size=52
+offset=468366 size=52
+offset=468426 size=52
+offset=468486 size=52
+
+[CURV]
+offset=478650 size=84
+offset=478742 size=68
+offset=478818 size=84
+offset=478910 size=100
+offset=479018 size=68
+offset=479094 size=68
+offset=479170 size=68
+offset=479246 size=68
+
+[MAP ]
+offset=496690 size=36
+offset=496734 size=36
+offset=496778 size=36
+offset=496822 size=36
+offset=496866 size=92
+offset=496966 size=36
+offset=497010 size=92
+offset=497110 size=60
+
+[MUIB]
+offset=499194 size=16
+offset=499440 size=16
+offset=499666 size=16
+offset=499892 size=16
+offset=500138 size=16
+offset=500544 size=16
+offset=500982 size=16
+offset=501314 size=16
+
+[PLST]
+offset=499218 size=52
+offset=499464 size=32
+offset=499690 size=32
+offset=499916 size=52
+offset=500162 size=212
+offset=500568 size=212
+offset=501006 size=72
+offset=501338 size=32
+
+[INST]
+offset=499278 size=130
+offset=499504 size=130
+offset=499730 size=130
+offset=499976 size=130
+offset=500382 size=130
+offset=500788 size=162
+offset=501086 size=130
+offset=501378 size=130
+
+[SPIB]
+offset=623240 size=48
+offset=623498 size=48
+offset=623756 size=48
+offset=624080 size=48
+offset=624404 size=48
+offset=624814 size=48
+offset=625104 size=48
+offset=625428 size=48
+
+[PRIB]
+offset=635954 size=18
+offset=636142 size=18
+offset=636330 size=18
+offset=636518 size=18
+offset=636706 size=18
+offset=636894 size=18
+offset=637082 size=18
+offset=637270 size=18
+
+[EVIB]
+offset=642934 size=38
+offset=643174 size=38
+offset=643382 size=38
+offset=643590 size=38
+offset=643798 size=38
+offset=644006 size=38
+offset=644214 size=38
+offset=644454 size=38
+
+[WAIB]
+offset=663520 size=32
+offset=663722 size=32
+offset=663924 size=32
+offset=664126 size=32
+offset=664328 size=32
+offset=664530 size=32
+offset=664732 size=32
+offset=664934 size=32
+
+[CMDB]
+offset=1117158 size=40
+offset=1117368 size=40
+offset=1117578 size=40
+offset=1117788 size=40
+offset=1117998 size=40
+offset=1118208 size=40
+offset=1118418 size=40
+offset=1118628 size=40
+
+[SLNB]
+offset=1136954 size=20
+
+[WAV ]
+offset=1137168 size=30
+offset=1137206 size=30
+offset=1137244 size=30
+offset=1137282 size=30
+offset=1137320 size=30
+offset=1137358 size=30
+offset=1137396 size=30
+offset=1137434 size=30
+
+[SNAB]
+offset=1201804 size=89
+offset=1201992 size=229
+offset=1202320 size=61
+offset=1202414 size=61
+offset=1202574 size=173
+offset=1202846 size=61
+offset=1202940 size=61
+offset=1203100 size=61
+
+[MODB]
+offset=1204702 size=54
+offset=1204788 size=54
+offset=1204874 size=94
+offset=1205000 size=54
+offset=1205086 size=62
+offset=1205180 size=54
+offset=1205266 size=94
+offset=1205392 size=94
+
+[SNDH]
+offset=1233158 size=12
+
+[STDT]
+offset=1233178 size=0
+
+[STBL]
+offset=1233186 size=0
+
+[HASH]
+offset=1233194 size=44864
+
+[DEL ]
+offset=1278066 size=0
+
+[MUTE]
+offset=1278074 size=0
+
+[REFI]
+offset=1278082 size=0
+
+[PLAT]
+offset=1278090 size=16
+
+[SND ]
+offset=1278114 size=241285174
+
+ERRORS:
+None

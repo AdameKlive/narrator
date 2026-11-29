@@ -1,0 +1,116 @@
+FILE: Dialogues_En.bank
+SIZE: 167004928
+TYPE: b'FEV '
+
+CHUNK COUNTS:
+LIST: 43
+LCNT: 6
+BUS : 2
+INST: 2
+FMT : 1
+BNKI: 1
+IBSB: 1
+MBSB: 1
+EVTB: 1
+TLNB: 1
+CTRO: 1
+MUIB: 1
+PLST: 1
+PRIB: 1
+SNDH: 1
+STDT: 1
+STBL: 1
+HASH: 1
+DEL : 1
+MUTE: 1
+REFI: 1
+PLAT: 1
+SND : 1
+
+EXAMPLES:
+
+[FMT ]
+offset=12 size=8
+
+[LIST]
+offset=28 size=27632
+offset=80 size=142
+offset=104 size=118
+offset=218 size=4
+offset=230 size=4
+offset=242 size=4
+offset=254 size=4
+offset=266 size=142
+
+[BNKI]
+offset=40 size=32
+
+[LCNT]
+offset=92 size=4
+offset=278 size=4
+offset=500 size=4
+offset=704 size=4
+offset=856 size=4
+offset=1118 size=4
+
+[IBSB]
+offset=116 size=42
+
+[BUS ]
+offset=166 size=44
+offset=352 size=44
+
+[MBSB]
+offset=302 size=42
+
+[EVTB]
+offset=524 size=147
+
+[TLNB]
+offset=728 size=26
+
+[CTRO]
+offset=774 size=2
+
+[MUIB]
+offset=880 size=16
+
+[PLST]
+offset=904 size=32
+
+[INST]
+offset=944 size=130
+offset=1168 size=130
+
+[PRIB]
+offset=1142 size=18
+
+[SNDH]
+offset=1426 size=12
+
+[STDT]
+offset=1446 size=0
+
+[STBL]
+offset=1454 size=26141
+
+[HASH]
+offset=27604 size=24
+
+[DEL ]
+offset=27636 size=0
+
+[MUTE]
+offset=27644 size=0
+
+[REFI]
+offset=27652 size=0
+
+[PLAT]
+offset=27660 size=0
+
+[SND ]
+offset=27668 size=166977252
+
+ERRORS:
+None
