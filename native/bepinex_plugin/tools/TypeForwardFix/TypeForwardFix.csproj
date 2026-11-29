@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AsmResolverDir Condition="'$(AsmResolverDir)' == ''">D:\ClaudeCode\narrator_tools\il2cppinterop</AsmResolverDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AsmResolver"><HintPath>$(AsmResolverDir)\AsmResolver.dll</HintPath></Reference>
+    <Reference Include="AsmResolver.PE.File"><HintPath>$(AsmResolverDir)\AsmResolver.PE.File.dll</HintPath></Reference>
+    <Reference Include="AsmResolver.PE"><HintPath>$(AsmResolverDir)\AsmResolver.PE.dll</HintPath></Reference>
+    <Reference Include="AsmResolver.DotNet"><HintPath>$(AsmResolverDir)\AsmResolver.DotNet.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

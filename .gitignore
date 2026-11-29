@@ -1,0 +1,29 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.db
+*.sqlite
+*.wav
+*.opus
+*.mp3
+/testdata/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.codex_run.log
+.codex_run_*.log
+/tests/fixtures/audio/*.ogg
+/tests/fixtures/audio/selection.json
+/artifacts/
+/.models/
+/.deps/
+/work/
+/region.json
+/voice_library.json
+# Cache przygotowanych próbek głosu (przycięty WAV + transkrypcja) - dane osobiste
+.synthesis_cache/
+# Folder głosów lektora (shared/voice_library.py) - osobiste próbki, nie do repo
+/glosy/
+ustawienia_lektora.json

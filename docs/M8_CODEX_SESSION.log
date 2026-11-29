@@ -1,0 +1,11 @@
+Naprawiłem forwarder `UnityEngine.MonoBehaviour` w lokalnej fasadzie. Błędy CS7069 zniknęły.
+
+**Build nadal nie przechodzi:** 4 błędy CS0012 wymagają `Il2CppInterop.Runtime` z typem `Il2CppObjectBase`. Nie znalazłem tej biblioteki w lokalnych narzędziach, repo ani cache NuGet.
+
+Zmiany gotowe do przeglądu:
+
+- Powtarzalne [narzędzie AsmResolver](D:/Narrator/native/bepinex_plugin/tools/TypeForwardFix/README.md), z backupem i weryfikacją zapisu.
+- Wykluczenie źródeł narzędzia z projektu pluginu.
+- Zaktualizowany [raport](D:/Narrator/docs/M8_NATIVE_REPORT.md) i pełny [log builda](D:/Narrator/docs/M8_CSHARP_BUILD_2026-09-08.log).
+
+Bez sieci, zmian w grach i commita.

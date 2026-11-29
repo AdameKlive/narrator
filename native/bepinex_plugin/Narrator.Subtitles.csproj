@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Narrator.Subtitles</AssemblyName>
+    <!-- Ścieżki do zgodnej instalacji BepInEx 5 i bibliotek Unity, bez kopiowania ich do repo. -->
+    <BepInExCore Condition="'$(BepInExCore)' == ''">$(MSBuildThisFileDirectory)references\BepInEx\core</BepInExCore>
+    <UnityManaged Condition="'$(UnityManaged)' == ''">$(MSBuildThisFileDirectory)references\Managed</UnityManaged>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="tools\**\*.cs" />
+    <Reference Include="BepInEx"><HintPath>$(BepInExCore)\BepInEx.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(BepInExCore)\0Harmony.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <!-- Cały zestaw modułów Unity zamiast dwóch nazwanych plików - typy silnika (np.
+       MonoBehaviour) bywają przekierowane (type forward) przez łańcuch kilku modułów,
+       nie tylko UnityEngine->CoreModule. Wymaga wszystkich plików w $(UnityManaged),
+       nie tylko dwóch - patrz docs/M8_NATIVE_REPORT.md.
+       UWAGA przy generowaniu $(UnityManaged) przez Il2CppDumper: NIE kopiuj
+       mscorlib.dll/System*.dll z DummyDll/ - kolidują z prawdziwym netstandard.library
+       SDK (CS0433 "typ istnieje w obu zestawach"). Kopiuj tylko pliki specyficzne dla
+       silnika/gry (Unity*.dll, Assembly-CSharp.dll, Il2CppDummyDll.dll, itp.). -->
+  <ItemGroup>
+    <UnityManagedDll Include="$(UnityManaged)\*.dll" />
+    <Reference Include="@(UnityManagedDll->'%(Filename)')">
+      <HintPath>%(UnityManagedDll.Identity)</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

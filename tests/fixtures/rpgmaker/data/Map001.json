@@ -1,0 +1,1 @@
+{"events": [null, {"id": 1, "name": "Guide", "pages": [{"list": [{"code": 101, "indent": 0, "parameters": ["Actor1", 0, 0, 2]}, {"code": 401, "indent": 0, "parameters": ["Welcome, traveler."]}, {"code": 401, "indent": 0, "parameters": ["The gate is open."]}, {"code": 102, "indent": 0, "parameters": [["Enter", "Stay"], 1, 0, 2, 0]}, {"code": 0, "indent": 0, "parameters": []}]}]}]}

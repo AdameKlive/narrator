@@ -1,0 +1,60 @@
+[project]
+name = "narrator"
+version = "0.1.0"
+description = "Polski lektor i tłumaczenie do gier - Studio (offline) + Runtime (w grze)."
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2",
+    "numpy>=2",
+    "scipy>=1.13",
+    "soundfile>=0.13",
+]
+
+[project.optional-dependencies]
+# Silniki mowy od 2026-10-23: OmniVoice, VoxCPM2 (lokalne) i ElevenLabs (chmura, bez
+# dodatkowych pakietów). Piper/XTTS/Chatterbox usunięte - przegrały ślepy test 2026-10-13.
+synthesis = ["imageio-ffmpeg>=0.6"]
+# Wybrany lektor po odsłuchu 2026-10-06. Sam pakiet instaluj osobno BEZ zależności:
+# `pip install omnivoice==0.2.1 --no-deps` - jego pełna lista ciągnie gradio,
+# tensorboardX i webdataset, potrzebne tylko do demo/treningu. Model (~3 GB)
+# w C.OMNIVOICE_MODEL_DIR. faster-whisper: auto-transkrypcja próbki głosu.
+synthesis-omnivoice = ["transformers>=5.3,<6", "accelerate>=1.10", "pydub>=0.25",
+                       "faster-whisper>=1.2,<2"]
+# Remis z OmniVoice w ślepym teście, wolniejszy. Też BEZ zależności:
+# `pip install voxcpm==2.0.3 --no-deps` + te małe pakiety; model w C.VOXCPM_MODEL_DIR.
+synthesis-voxcpm = ["addict>=2.4", "argbind>=0.3.9", "docstring_parser>=0.16", "simplejson>=3.19"]
+extract-unity = ["UnityPy>=1.20,<2"]
+# UE4/5: pliki w .pak skompresowane Oodle (Hellraiser: Revival) - pyooz to otwarta
+# implementacja dekompresora, bez DLL-ki Epic/RAD.
+extract-unreal = ["pyooz>=0.0.8,<0.1"]
+dev = [
+    "pytest>=8",
+]
+playback = ["sounddevice>=0.5", "pycaw>=20240210; sys_platform == 'win32'", "keyboard>=0.13.5"]
+capture = ["PyAudioWPatch>=0.2.12.6; sys_platform == 'win32'"]
+ocr = ["mss>=9", "rapidfuzz>=3", "rapidocr-onnxruntime>=1.3", "opencv-python-headless>=4"]
+engine-pipe = ["pywin32>=306; sys_platform == 'win32'", "psutil>=5.9"]
+studio-ui = ["PySide6>=6.7"]
+fixture = ["faster-whisper>=1.0", "rapidfuzz>=3"]
+# Zależności per moduł dołączane w kolejnych kamieniach milowych
+# (numpy/scipy do M1, pyaudiowpatch/soundcard do M2, sounddevice/pycaw do M3,
+# UnityPy/vgmstream do M4, silniki mowy do M5, rapidocr-onnxruntime/mss do M7, ...)
+# - żeby M0 nie ciągnął niczego, czego jeszcze nie ma jak użyć.
+
+[project.scripts]
+# Packaging M9: skróty do CLI zamiast `python -m ...` - pełny instalator/
+# PyInstaller świadomie poza zakresem tej sesji, patrz docs/M9_REPORT.md.
+narrator-extract = "studio.extract.__main__:main"
+narrator-translate = "studio.translate.__main__:main"
+narrator-synthesize = "studio.synthesize.__main__:main"
+narrator-fingerprint = "studio.fingerprint.build_index:main"
+narrator-ocr-index = "studio.ocr_index.build_index:main"
+narrator-studio = "studio.ui.app:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
